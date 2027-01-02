@@ -75,3 +75,41 @@ Translate="Übersetzen";
 "Unable to Open Link"="Link kann nicht geöffnet werden";
 "Copy Link"="Link kopieren";
 "Please copy and open the feedback link manually."="Bitte kopieren Sie den Feedback-Link und öffnen Sie ihn manuell.";
+
+// MARK: - Speech Recognition
+"Speaking %@"="Spricht %@";
+"Speaking %@, listening"="Spricht %@, hört zu";
+"Listening"="Hört zu";
+"Starting"="Wird gestartet";
+"Paused"="Pausiert";
+"Speak now"="Jetzt sprechen";
+"Getting ready…"="Wird vorbereitet…";
+"Getting ready"="Wird vorbereitet";
+"Restart"="Neu starten";
+"Restart recording"="Aufnahme neu starten";
+"Start listening"="Zuhören starten";
+"Use & translate"="Übernehmen & übersetzen";
+"Tap mic to try again"="Tippe auf das Mikrofon, um es erneut zu versuchen";
+"No recognized text yet"="Noch kein erkannter Text";
+"Recognized text: %@"="Erkannter Text: %@";
+
+// MARK: - Language Selection
+"Search %d languages"="%d Sprachen durchsuchen";
+"Your language"="Deine Sprache";
+"Their language"="Deren Sprache";
+"Languages"="Sprachen";
+"Close"="Schließen";
+"Clear search"="Suche löschen";
+"Selected"="Ausgewählt";
+"Select %@"="%@ auswählen";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="TISCHMODUS · NUR AUSGABE";
+"Table Mode"="Tischmodus";
+"Exit Table Mode"="Tischmodus beenden";
+"Speak to reply"="Zum Antworten sprechen";
+"THEM"="SIE";
+"YOU"="DU";
+"Please input your message"="Bitte gib deine Nachricht ein";
+"Translation history"="Übersetzungsverlauf";
+"Input mode"="Eingabemodus";

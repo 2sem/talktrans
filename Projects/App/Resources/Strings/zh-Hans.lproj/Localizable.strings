@@ -75,3 +75,41 @@ Translate="翻译";
 "Unable to Open Link"="无法打开链接";
 "Copy Link"="复制链接";
 "Please copy and open the feedback link manually."="请复制并手动打开反馈链接。";
+
+// MARK: - Speech Recognition
+"Speaking %@"="正在说%@";
+"Speaking %@, listening"="正在说%@，正在聆听";
+"Listening"="正在聆听";
+"Starting"="正在启动";
+"Paused"="已暂停";
+"Speak now"="请现在说话";
+"Getting ready…"="准备中…";
+"Getting ready"="准备中";
+"Restart"="重新开始";
+"Restart recording"="重新录音";
+"Start listening"="开始聆听";
+"Use & translate"="使用并翻译";
+"Tap mic to try again"="轻点麦克风重试";
+"No recognized text yet"="尚无识别文本";
+"Recognized text: %@"="识别的文本：%@";
+
+// MARK: - Language Selection
+"Search %d languages"="搜索 %d 种语言";
+"Your language"="你的语言";
+"Their language"="对方语言";
+"Languages"="语言";
+"Close"="关闭";
+"Clear search"="清除搜索";
+"Selected"="已选择";
+"Select %@"="选择%@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="桌面模式 · 仅显示译文";
+"Table Mode"="桌面模式";
+"Exit Table Mode"="退出桌面模式";
+"Speak to reply"="说话回复";
+"THEM"="对方";
+"YOU"="你";
+"Please input your message"="请输入您的消息";
+"Translation history"="翻译历史";
+"Input mode"="输入模式";

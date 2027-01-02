@@ -75,3 +75,41 @@ Translate="Traduire";
 "Unable to Open Link"="Impossible d’ouvrir le lien";
 "Copy Link"="Copier le lien";
 "Please copy and open the feedback link manually."="Veuillez copier et ouvrir manuellement le lien de commentaires.";
+
+// MARK: - Speech Recognition
+"Speaking %@"="Parler en %@";
+"Speaking %@, listening"="Parler en %@, écoute en cours";
+"Listening"="Écoute en cours";
+"Starting"="Démarrage";
+"Paused"="En pause";
+"Speak now"="Parlez maintenant";
+"Getting ready…"="Préparation…";
+"Getting ready"="Préparation";
+"Restart"="Recommencer";
+"Restart recording"="Recommencer l’enregistrement";
+"Start listening"="Commencer l’écoute";
+"Use & translate"="Utiliser et traduire";
+"Tap mic to try again"="Touchez le micro pour réessayer";
+"No recognized text yet"="Aucun texte reconnu pour l’instant";
+"Recognized text: %@"="Texte reconnu : %@";
+
+// MARK: - Language Selection
+"Search %d languages"="Rechercher parmi %d langues";
+"Your language"="Votre langue";
+"Their language"="Leur langue";
+"Languages"="Langues";
+"Close"="Fermer";
+"Clear search"="Effacer la recherche";
+"Selected"="Sélectionné";
+"Select %@"="Sélectionner %@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="MODE TABLE · TRADUCTION SEULE";
+"Table Mode"="Mode table";
+"Exit Table Mode"="Quitter le mode table";
+"Speak to reply"="Parler pour répondre";
+"THEM"="EUX";
+"YOU"="VOUS";
+"Please input your message"="Veuillez saisir votre message";
+"Translation history"="Historique des traductions";
+"Input mode"="Mode de saisie";

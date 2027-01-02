@@ -75,3 +75,41 @@ Translate="Translate";
 "Unable to Open Link"="Unable to Open Link";
 "Copy Link"="Copy Link";
 "Please copy and open the feedback link manually."="Please copy and open the feedback link manually.";
+
+// MARK: - Speech Recognition
+"Speaking %@"="Speaking %@";
+"Speaking %@, listening"="Speaking %@, listening";
+"Listening"="Listening";
+"Starting"="Starting";
+"Paused"="Paused";
+"Speak now"="Speak now";
+"Getting ready…"="Getting ready…";
+"Getting ready"="Getting ready";
+"Restart"="Restart";
+"Restart recording"="Restart recording";
+"Start listening"="Start listening";
+"Use & translate"="Use & translate";
+"Tap mic to try again"="Tap mic to try again";
+"No recognized text yet"="No recognized text yet";
+"Recognized text: %@"="Recognized text: %@";
+
+// MARK: - Language Selection
+"Search %d languages"="Search %d languages";
+"Your language"="Your language";
+"Their language"="Their language";
+"Languages"="Languages";
+"Close"="Close";
+"Clear search"="Clear search";
+"Selected"="Selected";
+"Select %@"="Select %@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="TABLE MODE · OUTPUT ONLY";
+"Table Mode"="Table Mode";
+"Exit Table Mode"="Exit Table Mode";
+"Speak to reply"="Speak to reply";
+"THEM"="THEM";
+"YOU"="YOU";
+"Please input your message"="Please input your message";
+"Translation history"="Translation history";
+"Input mode"="Input mode";

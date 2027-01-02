@@ -80,13 +80,14 @@ struct LanguageSelectionScreen: View {
 
 		return languages.filter { locale in
 			locale.displayName.localizedCaseInsensitiveContains(trimmedSearch)
+				|| locale.displayName.localized().localizedCaseInsensitiveContains(trimmedSearch)
 				|| locale.nativeDisplayName.localizedCaseInsensitiveContains(trimmedSearch)
 				|| locale.rawValue.localizedCaseInsensitiveContains(trimmedSearch)
 		}
 	}
 
 	private var searchPlaceholder: String {
-		String(format: "Search %d languages", languages.count)
+		String(format: "Search %d languages".localized(), languages.count)
 	}
 
 	var body: some View {
@@ -187,7 +188,7 @@ private extension LanguageSelectionScreen {
 				.font(.system(size: 15, weight: .semibold))
 				.foregroundStyle(selectedRole.accent)
 
-			TextField(searchPlaceholder.localized(), text: $searchText)
+			TextField(searchPlaceholder, text: $searchText)
 				.font(.system(size: 16, weight: .medium))
 				.foregroundStyle(Color.duoTextPrimary)
 				.textInputAutocapitalization(.never)
@@ -257,7 +258,7 @@ private struct LanguageSummaryColumn: View {
 			HStack(spacing: 8) {
 				LanguageFlagView(locale: locale, width: 22, height: 15)
 
-				Text(locale.displayName)
+				Text(locale.displayName.localized())
 					.font(.system(size: 22, weight: .bold, design: .rounded))
 					.foregroundStyle(Color.duoTextPrimary)
 					.lineLimit(1)
@@ -282,7 +283,7 @@ private struct LanguageRow: View {
 				LanguageFlagView(locale: locale, width: 40, height: 28)
 
 				VStack(alignment: .leading, spacing: 3) {
-					Text(locale.displayName)
+					Text(locale.displayName.localized())
 						.font(.system(size: 16, weight: .semibold))
 						.foregroundStyle(Color.duoTextPrimary)
 						.lineLimit(1)
@@ -329,9 +330,9 @@ private struct LanguageRow: View {
 			)
 		}
 		.buttonStyle(.plain)
-		.accessibilityLabel("\(locale.displayName), \(locale.nativeDisplayName)")
+		.accessibilityLabel("\(locale.displayName.localized()), \(locale.nativeDisplayName)")
 		.accessibilityValue(isSelected ? "Selected".localized() : "")
-		.accessibilityHint("Select \(locale.displayName)".localized())
+		.accessibilityHint(String(format: "Select %@".localized(), locale.displayName.localized()))
 	}
 }
 

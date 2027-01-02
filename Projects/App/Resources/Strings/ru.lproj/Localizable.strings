@@ -75,3 +75,41 @@ Translate="Переведите";
 "Unable to Open Link"="Не удалось открыть ссылку";
 "Copy Link"="Копировать ссылку";
 "Please copy and open the feedback link manually."="Скопируйте ссылку обратной связи и откройте ее вручную.";
+
+// MARK: - Speech Recognition
+"Speaking %@"="Речь: %@";
+"Speaking %@, listening"="Речь: %@, прослушивание";
+"Listening"="Слушаю";
+"Starting"="Запуск";
+"Paused"="Пауза";
+"Speak now"="Говорите сейчас";
+"Getting ready…"="Подготовка…";
+"Getting ready"="Подготовка";
+"Restart"="Заново";
+"Restart recording"="Начать запись заново";
+"Start listening"="Начать прослушивание";
+"Use & translate"="Использовать и перевести";
+"Tap mic to try again"="Нажмите на микрофон, чтобы попробовать снова";
+"No recognized text yet"="Распознанного текста пока нет";
+"Recognized text: %@"="Распознанный текст: %@";
+
+// MARK: - Language Selection
+"Search %d languages"="Поиск среди %d языков";
+"Your language"="Ваш язык";
+"Their language"="Язык собеседника";
+"Languages"="Языки";
+"Close"="Закрыть";
+"Clear search"="Очистить поиск";
+"Selected"="Выбрано";
+"Select %@"="Выбрать %@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="РЕЖИМ СТОЛА · ТОЛЬКО ПЕРЕВОД";
+"Table Mode"="Режим стола";
+"Exit Table Mode"="Выйти из режима стола";
+"Speak to reply"="Ответить голосом";
+"THEM"="СОБЕСЕДНИК";
+"YOU"="ВЫ";
+"Please input your message"="Введите ваше сообщение";
+"Translation history"="История переводов";
+"Input mode"="Режим ввода";

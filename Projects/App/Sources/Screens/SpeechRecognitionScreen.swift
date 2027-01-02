@@ -83,19 +83,21 @@ struct SpeechRecognitionScreen: View {
 		}
 		.onChange(of: viewModel.isListeningReady) { _, ready in
 			if ready {
-				AccessibilityNotification.Announcement("Speak now").post()
+				AccessibilityNotification.Announcement("Speak now".localized()).post()
 			}
 		}
 		.sensoryFeedback(.start, trigger: viewModel.isListeningReady) { _, new in new }
 	}
 
 	private var speakerPill: some View {
-		HStack(spacing: 10) {
+		let localizedSourceName = sourceLocale.displayName.localized()
+
+		return HStack(spacing: 10) {
 			HStack(spacing: 10) {
 				Text(sourceLocale.flagEmoji)
 					.font(.system(size: 15))
 
-				Text(verbatim: hasLongDisplayText ? sourceLocale.displayName : "Speaking \(sourceLocale.displayName)")
+				Text(hasLongDisplayText ? localizedSourceName : String(format: "Speaking %@".localized(), localizedSourceName))
 					.font(.system(size: hasLongDisplayText ? 16 : 17, weight: .bold))
 					.foregroundStyle(Color.duoYouAccentDeep)
 					.lineLimit(1)
@@ -117,7 +119,11 @@ struct SpeechRecognitionScreen: View {
 		.background(Color.duoYouAccent.opacity(0.13))
 		.clipShape(.capsule)
 		.accessibilityElement(children: .combine)
-		.accessibilityLabel(hasLongDisplayText ? "Speaking \(sourceLocale.displayName), listening" : "Speaking \(sourceLocale.displayName)")
+		.accessibilityLabel(
+			hasLongDisplayText
+				? String(format: "Speaking %@, listening".localized(), localizedSourceName)
+				: String(format: "Speaking %@".localized(), localizedSourceName)
+		)
 	}
 
 	private var listeningStatus: some View {
@@ -127,7 +133,7 @@ struct SpeechRecognitionScreen: View {
 				.frame(width: 7, height: 7)
 				.opacity(viewModel.isListeningReady ? 1 : 0.45)
 
-			Text(verbatim: listeningStatusTitle)
+			Text(listeningStatusTitle)
 				.font(.system(size: 13, weight: .bold))
 				.foregroundStyle(Color.duoYouAccentDeep.opacity(0.82))
 		}
@@ -143,7 +149,7 @@ struct SpeechRecognitionScreen: View {
 					.font(.system(size: 11, weight: .bold))
 					.foregroundStyle(Color.duoYouAccentDeep)
 
-				Text(verbatim: "Restart")
+				Text("Restart".localized())
 					.font(.system(size: 13, weight: .bold))
 					.foregroundStyle(Color.duoYouAccentDeep)
 			}
@@ -157,7 +163,7 @@ struct SpeechRecognitionScreen: View {
 			.contentShape(.capsule)
 		}
 		.buttonStyle(.plain)
-		.accessibilityLabel("Restart recording")
+		.accessibilityLabel("Restart recording".localized())
 	}
 
 	private var microphoneButton: some View {
@@ -207,15 +213,15 @@ struct SpeechRecognitionScreen: View {
 
 	private var micAccessibilityLabel: String {
 		if !viewModel.isListeningReady, text.isEmpty, viewModel.errorMessage == nil {
-			return "Getting ready"
+			return "Getting ready".localized()
 		}
-		return viewModel.isRecognizing || !text.isEmpty ? "Restart recording" : "Start listening"
+		return viewModel.isRecognizing || !text.isEmpty ? "Restart recording".localized() : "Start listening".localized()
 	}
 
 	private var listeningStatusTitle: String {
-		if viewModel.isListeningReady { return "Listening" }
+		if viewModel.isListeningReady { return "Listening".localized() }
 		let isStarting = viewModel.isRecognizing || (viewModel.errorMessage == nil && text.isEmpty)
-		return isStarting ? "Starting" : "Paused"
+		return isStarting ? "Starting".localized() : "Paused".localized()
 	}
 
 	private var micOuterDiameter: CGFloat {
@@ -245,7 +251,7 @@ struct SpeechRecognitionScreen: View {
 					.padding(.horizontal, 56)
 			}
 		}
-		.accessibilityLabel(text.isEmpty ? "No recognized text yet" : "Recognized text: \(text)")
+		.accessibilityLabel(text.isEmpty ? "No recognized text yet".localized() : String(format: "Recognized text: %@".localized(), text))
 	}
 
 	private var transcriptCard: some View {
@@ -267,7 +273,7 @@ struct SpeechRecognitionScreen: View {
 	private var actionButtons: some View {
 		HStack(spacing: 20) {
 			Button(action: cancel) {
-				Text(verbatim: "Cancel")
+				Text("Cancel".localized())
 					.font(.system(size: 18, weight: .bold))
 					.frame(maxWidth: .infinity)
 					.frame(height: 64)
@@ -282,7 +288,7 @@ struct SpeechRecognitionScreen: View {
 					viewModel.stopRecognition()
 					onProcess()
 				}) {
-					Text(verbatim: processTitle)
+					Text(processTitle)
 						.font(.system(size: 18, weight: .bold))
 						.frame(maxWidth: .infinity)
 						.frame(height: 64)
@@ -340,10 +346,10 @@ struct SpeechRecognitionScreen: View {
 		}
 
 		if viewModel.errorMessage != nil {
-			return "Tap mic to try again"
+			return "Tap mic to try again".localized()
 		}
 
-		return viewModel.isListeningReady ? "Speak now" : "Getting ready…"
+		return viewModel.isListeningReady ? "Speak now".localized() : "Getting ready…".localized()
 	}
 
 	private var hasLongDisplayText: Bool {

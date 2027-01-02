@@ -75,3 +75,41 @@ Translate="แปลความ";
 "Unable to Open Link"="ไม่สามารถเปิดลิงก์ได้";
 "Copy Link"="คัดลอกลิงก์";
 "Please copy and open the feedback link manually."="โปรดคัดลอกและเปิดลิงก์ข้อเสนอแนะด้วยตนเอง";
+
+// MARK: - Speech Recognition
+"Speaking %@"="พูดภาษา%@";
+"Speaking %@, listening"="พูดภาษา%@ กำลังฟัง";
+"Listening"="กำลังฟัง";
+"Starting"="กำลังเริ่ม";
+"Paused"="หยุดชั่วคราว";
+"Speak now"="พูดได้เลย";
+"Getting ready…"="กำลังเตรียมพร้อม…";
+"Getting ready"="กำลังเตรียมพร้อม";
+"Restart"="เริ่มใหม่";
+"Restart recording"="เริ่มบันทึกใหม่";
+"Start listening"="เริ่มฟัง";
+"Use & translate"="ใช้และแปล";
+"Tap mic to try again"="แตะไมโครโฟนเพื่อลองอีกครั้ง";
+"No recognized text yet"="ยังไม่มีข้อความที่รู้จำ";
+"Recognized text: %@"="ข้อความที่รู้จำ: %@";
+
+// MARK: - Language Selection
+"Search %d languages"="ค้นหา %d ภาษา";
+"Your language"="ภาษาของคุณ";
+"Their language"="ภาษาของอีกฝ่าย";
+"Languages"="ภาษา";
+"Close"="ปิด";
+"Clear search"="ล้างการค้นหา";
+"Selected"="เลือกแล้ว";
+"Select %@"="เลือก%@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="โหมดโต๊ะ · แสดงเฉพาะคำแปล";
+"Table Mode"="โหมดโต๊ะ";
+"Exit Table Mode"="ออกจากโหมดโต๊ะ";
+"Speak to reply"="พูดเพื่อตอบกลับ";
+"THEM"="อีกฝ่าย";
+"YOU"="คุณ";
+"Please input your message"="โปรดป้อนข้อความของคุณ";
+"Translation history"="ประวัติการแปล";
+"Input mode"="โหมดป้อนข้อมูล";

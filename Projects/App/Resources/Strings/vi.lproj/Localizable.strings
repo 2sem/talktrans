@@ -75,3 +75,41 @@ Translate="Dịch";
 "Unable to Open Link"="Không thể mở liên kết";
 "Copy Link"="Sao chép liên kết";
 "Please copy and open the feedback link manually."="Vui lòng sao chép và mở liên kết phản hồi theo cách thủ công.";
+
+// MARK: - Speech Recognition
+"Speaking %@"="Đang nói %@";
+"Speaking %@, listening"="Đang nói %@, đang nghe";
+"Listening"="Đang nghe";
+"Starting"="Đang bắt đầu";
+"Paused"="Đã tạm dừng";
+"Speak now"="Hãy nói ngay";
+"Getting ready…"="Đang chuẩn bị…";
+"Getting ready"="Đang chuẩn bị";
+"Restart"="Bắt đầu lại";
+"Restart recording"="Ghi âm lại";
+"Start listening"="Bắt đầu nghe";
+"Use & translate"="Dùng & dịch";
+"Tap mic to try again"="Chạm vào mic để thử lại";
+"No recognized text yet"="Chưa có văn bản được nhận dạng";
+"Recognized text: %@"="Văn bản được nhận dạng: %@";
+
+// MARK: - Language Selection
+"Search %d languages"="Tìm kiếm %d ngôn ngữ";
+"Your language"="Ngôn ngữ của bạn";
+"Their language"="Ngôn ngữ của họ";
+"Languages"="Ngôn ngữ";
+"Close"="Đóng";
+"Clear search"="Xóa tìm kiếm";
+"Selected"="Đã chọn";
+"Select %@"="Chọn %@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="CHẾ ĐỘ BÀN · CHỈ HIỂN THỊ BẢN DỊCH";
+"Table Mode"="Chế độ bàn";
+"Exit Table Mode"="Thoát chế độ bàn";
+"Speak to reply"="Nói để trả lời";
+"THEM"="HỌ";
+"YOU"="BẠN";
+"Please input your message"="Vui lòng nhập tin nhắn của bạn";
+"Translation history"="Lịch sử dịch";
+"Input mode"="Chế độ nhập";
