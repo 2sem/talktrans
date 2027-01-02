@@ -47,13 +47,10 @@ let project = Project(
                         "Rewarded": "ca-app-pub-9684378399371172/7656598281"
                     ],
                     "Itunes App Id": "1186147362",
-                    "NSUserTrackingUsageDescription": "Use location information to explore nearby attractions.",
+                    "NSUserTrackingUsageDescription": "Talk Translator uses this identifier to show you ads that are more relevant to your interests.",
                     "ITSAppUsesNonExemptEncryption": "NO",
                     "CFBundleShortVersionString": "${MARKETING_VERSION}",
                     "CFBundleDisplayName": "Talk Translator",
-                    "NSAppTransportSecurity": [
-                        "NSAllowsArbitraryLoads": true,
-                    ],
                     "NSMicrophoneUsageDescription": "For Speech Recognition",
                     "NSSpeechRecognitionUsageDescription": "For Speech Recognition",
 					"UIViewControllerBasedStatusBarAppearance": true,

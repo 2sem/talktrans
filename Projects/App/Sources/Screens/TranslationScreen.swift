@@ -503,12 +503,6 @@ private struct DuoTableModeView: View {
 				endPoint: .bottomTrailing
 			)
 
-			Capsule()
-				.fill(Color.black.opacity(0.94))
-				.frame(width: 28, height: 96)
-				.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-				.padding(.leading, 14)
-
 			VStack(spacing: 0) {
 				HStack(alignment: .top) {
 					HStack(spacing: 10) {
@@ -560,12 +554,7 @@ private struct DuoTableModeView: View {
 				.scrollBounceBehavior(.basedOnSize)
 				.accessibilityLabel(displayText)
 
-				Spacer(minLength: 18)
-
-				Capsule()
-					.fill(Color.duoTableThemText.opacity(0.28))
-					.frame(width: 210, height: 8)
-					.padding(.bottom, 16)
+				Spacer(minLength: 42)
 			}
 		}
 	}
