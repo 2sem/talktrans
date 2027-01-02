@@ -103,7 +103,7 @@ struct TranslationScreen: View {
 				text: $speechDraftText,
 				sourceLocale: viewModel.nativeLocale,
 				targetLocale: viewModel.translatedLocale,
-				processTitle: "Use & translate",
+				processTitle: "Use & translate".localized(),
 				onProcess: {
 					processRecognizedSpeech()
 				},
@@ -305,7 +305,7 @@ struct TranslationScreen: View {
 						.progressViewStyle(CircularProgressViewStyle(tint: .white))
 						.scaleEffect(0.8)
 				} else {
-					Text("Translate")
+					Text("Translate".localized())
 						.font(.system(size: 17, weight: .semibold))
 				}
 			}
@@ -345,7 +345,7 @@ struct TranslationScreen: View {
 				)
 		}
 		.buttonStyle(.plain)
-		.accessibilityLabel("Table Mode")
+		.accessibilityLabel("Table Mode".localized())
 	}
 
 	@ViewBuilder
@@ -510,7 +510,7 @@ private struct DuoTableModeView: View {
 							.fill(Color.duoThemAccent)
 							.frame(width: 8, height: 8)
 
-						Text("TABLE MODE · OUTPUT ONLY")
+						Text("TABLE MODE · OUTPUT ONLY".localized())
 							.font(.system(size: 14, weight: .bold, design: .rounded))
 							.tracking(4)
 							.foregroundStyle(Color.duoThemAccentDeep)
@@ -793,7 +793,7 @@ private struct DuoTableModeLanguagePill: View {
 			Text(locale.flagEmoji)
 				.font(.system(size: 18))
 
-			Text("\(roleTitle) · \(locale.displayName.uppercased())")
+			Text("\(roleTitle) · \(locale.displayName.localized().uppercased())")
 				.font(.system(size: 19, weight: .bold, design: .rounded))
 				.foregroundStyle(accent)
 				.tracking(1.6)
@@ -829,7 +829,7 @@ private struct DuoHeaderView: View {
 						.frame(width: 32, height: 32)
 						.background(Color.duoSurface, in: Circle())
 				}
-				.accessibilityLabel("Translation history")
+				.accessibilityLabel("Translation history".localized())
 
 				WatchAdButton(
 					size: 32,
@@ -859,7 +859,7 @@ private struct DuoModeSelectorView: View {
 		}
 		.padding(3)
 		.background(Color.duoControlSurface.opacity(0.7), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-		.accessibilityLabel("Input mode")
+		.accessibilityLabel("Input mode".localized())
 	}
 
 	private func modeItem(title: String, systemImage: String, isSelected: Bool, action: @escaping () -> Void) -> some View {

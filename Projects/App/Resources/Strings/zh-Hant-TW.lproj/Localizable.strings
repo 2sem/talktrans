@@ -75,3 +75,41 @@ Translate="翻譯";
 "Unable to Open Link"="無法開啟連結";
 "Copy Link"="複製連結";
 "Please copy and open the feedback link manually."="請複製並手動開啟回饋連結。";
+
+// MARK: - Speech Recognition
+"Speaking %@"="正在說%@";
+"Speaking %@, listening"="正在說%@，正在聆聽";
+"Listening"="正在聆聽";
+"Starting"="正在啟動";
+"Paused"="已暫停";
+"Speak now"="請現在說話";
+"Getting ready…"="準備中…";
+"Getting ready"="準備中";
+"Restart"="重新開始";
+"Restart recording"="重新錄音";
+"Start listening"="開始聆聽";
+"Use & translate"="使用並翻譯";
+"Tap mic to try again"="點一下麥克風再試一次";
+"No recognized text yet"="尚無辨識文字";
+"Recognized text: %@"="辨識的文字：%@";
+
+// MARK: - Language Selection
+"Search %d languages"="搜尋 %d 種語言";
+"Your language"="你的語言";
+"Their language"="對方語言";
+"Languages"="語言";
+"Close"="關閉";
+"Clear search"="清除搜尋";
+"Selected"="已選取";
+"Select %@"="選取%@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="桌面模式 · 僅顯示譯文";
+"Table Mode"="桌面模式";
+"Exit Table Mode"="結束桌面模式";
+"Speak to reply"="說話回覆";
+"THEM"="對方";
+"YOU"="你";
+"Please input your message"="請輸入您的訊息";
+"Translation history"="翻譯紀錄";
+"Input mode"="輸入模式";

@@ -75,3 +75,41 @@ Translate="翻訳";
 "Unable to Open Link"="リンクを開けません";
 "Copy Link"="リンクをコピー";
 "Please copy and open the feedback link manually."="フィードバックリンクをコピーして手動で開いてください。";
+
+// MARK: - Speech Recognition
+"Speaking %@"="%@で話す";
+"Speaking %@, listening"="%@で話す、聞き取り中";
+"Listening"="聞き取り中";
+"Starting"="開始中";
+"Paused"="一時停止";
+"Speak now"="今すぐ話してください";
+"Getting ready…"="準備中…";
+"Getting ready"="準備中";
+"Restart"="やり直す";
+"Restart recording"="録音をやり直す";
+"Start listening"="聞き取りを開始";
+"Use & translate"="使用して翻訳";
+"Tap mic to try again"="マイクをタップして再試行";
+"No recognized text yet"="認識されたテキストはまだありません";
+"Recognized text: %@"="認識されたテキスト: %@";
+
+// MARK: - Language Selection
+"Search %d languages"="%d言語を検索";
+"Your language"="あなたの言語";
+"Their language"="相手の言語";
+"Languages"="言語";
+"Close"="閉じる";
+"Clear search"="検索をクリア";
+"Selected"="選択済み";
+"Select %@"="%@を選択";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="テーブルモード・訳文のみ表示";
+"Table Mode"="テーブルモード";
+"Exit Table Mode"="テーブルモードを終了";
+"Speak to reply"="話して返信";
+"THEM"="相手";
+"YOU"="あなた";
+"Please input your message"="メッセージを入力してください";
+"Translation history"="翻訳履歴";
+"Input mode"="入力モード";

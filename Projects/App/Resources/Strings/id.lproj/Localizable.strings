@@ -75,3 +75,41 @@ Translate="Menterjemahkan";
 "Unable to Open Link"="Tidak dapat membuka tautan";
 "Copy Link"="Salin tautan";
 "Please copy and open the feedback link manually."="Silakan salin dan buka tautan masukan secara manual.";
+
+// MARK: - Speech Recognition
+"Speaking %@"="Berbicara %@";
+"Speaking %@, listening"="Berbicara %@, mendengarkan";
+"Listening"="Mendengarkan";
+"Starting"="Memulai";
+"Paused"="Dijeda";
+"Speak now"="Bicara sekarang";
+"Getting ready…"="Bersiap…";
+"Getting ready"="Bersiap";
+"Restart"="Mulai ulang";
+"Restart recording"="Mulai ulang rekaman";
+"Start listening"="Mulai mendengarkan";
+"Use & translate"="Gunakan & terjemahkan";
+"Tap mic to try again"="Ketuk mikrofon untuk mencoba lagi";
+"No recognized text yet"="Belum ada teks yang dikenali";
+"Recognized text: %@"="Teks yang dikenali: %@";
+
+// MARK: - Language Selection
+"Search %d languages"="Cari %d bahasa";
+"Your language"="Bahasa Anda";
+"Their language"="Bahasa mereka";
+"Languages"="Bahasa";
+"Close"="Tutup";
+"Clear search"="Hapus pencarian";
+"Selected"="Dipilih";
+"Select %@"="Pilih %@";
+
+// MARK: - Table Mode
+"TABLE MODE · OUTPUT ONLY"="MODE MEJA · HANYA HASIL";
+"Table Mode"="Mode Meja";
+"Exit Table Mode"="Keluar dari Mode Meja";
+"Speak to reply"="Bicara untuk membalas";
+"THEM"="MEREKA";
+"YOU"="ANDA";
+"Please input your message"="Silakan masukkan pesan Anda";
+"Translation history"="Riwayat terjemahan";
+"Input mode"="Mode input";
