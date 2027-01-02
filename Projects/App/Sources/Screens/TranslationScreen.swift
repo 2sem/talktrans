@@ -20,6 +20,7 @@ struct TranslationScreen: View {
 	@State private var showSpeechRecognition = false
 	@State private var showHistory = false
 	@State private var showAdFreeToast = false
+	@State private var adFreeToastTask: Task<Void, Never>?
 	@State private var lastHandledTranslationID: UUID?
 	@State private var isTableModePresented = false
 	@State private var lastTableModeTranslationInput = ""
@@ -77,6 +78,10 @@ struct TranslationScreen: View {
 				}
 				.transition(.scale)
 			}
+
+			if showAdFreeToast {
+				adFreeToastView
+			}
 		}
 		.statusBarHidden(isTableModePresented)
 		.onChange(of: viewModel.lastCompletedTranslationID) { _, newValue in
@@ -94,6 +99,10 @@ struct TranslationScreen: View {
 			translateTableModeInputIfNeeded()
 		}
 		.animation(.easeInOut, value: isTableModePresented)
+		.animation(.easeInOut(duration: 0.3), value: showAdFreeToast)
+		.onDisappear {
+			adFreeToastTask?.cancel()
+		}
 		.translationTask(viewModel.translationConfiguration) { [sessionBindingRequestID] session in
 			await viewModel.setTranslationSession(session, for: sessionBindingRequestID)
 		}
@@ -202,7 +211,8 @@ struct TranslationScreen: View {
 
 	private var normalHeader: some View {
 		DuoHeaderView(
-			onHistoryTapped: { showHistory = true }
+			onHistoryTapped: { showHistory = true },
+			onAdFreeActivated: { presentAdFreeToast() }
 		)
 	}
 
@@ -358,7 +368,40 @@ struct TranslationScreen: View {
 		}
 	}
 
+	private var adFreeToastView: some View {
+		VStack {
+			Spacer()
+			HStack(spacing: 6) {
+				Image(systemName: "checkmark.circle.fill")
+					.foregroundStyle(.green)
+				Text("Ad-free for 1 hour")
+					.font(.system(size: 14, weight: .medium))
+			}
+			.padding(.horizontal, 16)
+			.padding(.vertical, 10)
+			.background(.regularMaterial, in: Capsule())
+			.padding(.bottom, usesCompactHeightLayout ? 32 : 100)
+			.accessibilityElement(children: .combine)
+		}
+		.transition(.opacity.combined(with: .move(edge: .bottom)))
+		.allowsHitTesting(false)
+	}
+
 	// MARK: - Private helpers
+
+	private func presentAdFreeToast() {
+		adFreeToastTask?.cancel()
+		withAnimation(.easeInOut(duration: 0.3)) {
+			showAdFreeToast = true
+		}
+		adFreeToastTask = Task { @MainActor in
+			try? await Task.sleep(for: .seconds(2))
+			guard !Task.isCancelled else { return }
+			withAnimation(.easeInOut(duration: 0.3)) {
+				showAdFreeToast = false
+			}
+		}
+	}
 
 	private func saveTranslationEntry() {
 		let entry = TranslationEntry(
@@ -809,6 +852,7 @@ private struct DuoTableModeLanguagePill: View {
 
 private struct DuoHeaderView: View {
 	let onHistoryTapped: () -> Void
+	let onAdFreeActivated: () -> Void
 
 	var body: some View {
 		HStack(spacing: 12) {
@@ -832,6 +876,7 @@ private struct DuoHeaderView: View {
 				.accessibilityLabel("Translation history")
 
 				WatchAdButton(
+					onAdFreeActivated: onAdFreeActivated,
 					size: 32,
 					cornerRadius: 16,
 					iconSize: 14,

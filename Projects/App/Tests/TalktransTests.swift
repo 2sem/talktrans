@@ -113,4 +113,19 @@ struct TalktransTests {
 		#expect(viewModel.translatedText == "Hello")
 	}
 
+	@Test func swiftUIAdManager_isTesting_checksRequestedUnit() {
+		let manager = SwiftUIAdManager()
+		manager.testUnits = [.launch]
+
+		#expect(manager.isTesting(unit: .launch))
+		#expect(!manager.isTesting(unit: .full))
+		#expect(!manager.isTesting(unit: .banner))
+		#expect(!manager.isTesting(unit: .rewarded))
+	}
+
+	@Test @MainActor func sendadvApp_configureFirebaseIfNeeded_isIdempotent() {
+		SendadvApp.configureFirebaseIfNeeded()
+		SendadvApp.configureFirebaseIfNeeded()
+	}
+
 }

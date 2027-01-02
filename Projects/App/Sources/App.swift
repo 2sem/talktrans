@@ -14,6 +14,10 @@ struct SendadvApp: App {
     @StateObject private var adManager = SwiftUIAdManager()
     @StateObject private var reviewManager = ReviewManager()
     @StateObject private var analyticsManager = AnalyticsManager()
+
+    init() {
+        Self.configureFirebaseIfNeeded()
+    }
     
     var body: some Scene {
         WindowGroup {
@@ -31,6 +35,13 @@ struct SendadvApp: App {
         .modelContainer(for: TranslationEntry.self)
     }
     
+    static func configureFirebaseIfNeeded() {
+        guard FirebaseApp.app() == nil else {
+            return
+        }
+        FirebaseApp.configure()
+    }
+
     private func setupAds() {
         guard !isSetupDone else {
             return
@@ -42,8 +53,6 @@ struct SendadvApp: App {
 
         MobileAds.shared.start { [weak adManager] status in
             guard let adManager = adManager else { return }
-            
-            FirebaseApp.configure()
             
             adManager.setup()
             
